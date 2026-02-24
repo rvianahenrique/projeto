@@ -22,7 +22,7 @@ O projeto possui alternância entre modo claro e escuro com persistência usando
 
 ## 🔗 Deploy
 
-https://seu-link-da-vercel.vercel.app
+(https://henriquevianalinks.vercel.app/)
 
 ## 👤 Autor
 
